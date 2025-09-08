@@ -1,13 +1,104 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title>Apresentação - Enzo</title>
-        
-        <link rel="stylesheet" href="">
-    </head>
-    <body>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Página de Apresentação</title>
+    <link rel="stylesheet" href="..\CSS\style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">MeuSite</div>
+        <ul>
+            <li><a href="#">Início</a></li>
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Serviços</a></li>
+            <li><a href="#">Contato</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <section class="intro" aria-labelledby="intro-title">
+            <div class="photo-wrap">
+                <img src="..\Photos\enzo_anthony.png" alt="Foto de apresentação" class="photo">
+                <div class="spacer" aria-hidden="true"></div>
+            </div>
 
-    </body>
+            <div class="intro-text">
+                <h1 id="intro-title">Oi — eu sou Goku...</h1>
+                <p>✨ Eu sou um caos fofo.</p>
+                <p>🌸 Amo café, playlists tristes e rir de piadas ruins.</p>
+                <p>💭 Penso demais em absolutamente tudo (inclusive nesse texto e no Santos).</p>
+                <p>🙃 Metade do tempo tô sonhando acordada, a outra metade surtando de leve (sempre envolvendo o Santos!!!).</p>
+                <p>💌 Se for pra me conquistar: paciência, memes e chocolate.</p>
+                <br>
+                <p>Nome: Enzo Anthony Mazini Monteiro</p>
+                <p>Idade: Segredo 🤫</p>
+                <p>Pronomes: Ele 😎🤏| Dela 🥰| Santos 🐳👑</p>
+                <p>Personalidade: Meiga e neurótica 🤭</p>
+            </div>
+        </section>
+
+        <section class="comments-section" aria-labelledby="comments-title">
+            <div class="comments-header">
+                <h2 id="comments-title" style="margin:0; font-size:16px;">Comentários</h2>
+            </div>
+
+            <div class="comments-grid">
+                <!-- Comentário 1 -->
+                <article class="comment">
+                    <img class="avatar" src="..\Photos\joao_paulo.png" alt="Avatar usuário D">
+                    <div class="body">
+                        <div class="name">João Paulo</div>
+                        <div class="text">☝️ Este é o meu filho favorito!!!</div>      
+                    </div>
+                </article>   
+
+                <!-- Comentário 2 -->
+                <article class="comment">
+                    <img class="avatar" src="..\Photos\pikachu.png" alt="Avatar usuário B">
+                    <div class="body">
+                        <div class="name">Pikachu</div>
+                        <div class="text">Pika-pika.</div>
+                    </div>
+                </article>
+
+                <!-- Comentário 3 -->
+                <article class="comment">
+                    <img class="avatar" src="..\Photos\fabio_ivanhosky.png" alt="Avatar usuário C">
+                    <div class="body">
+                        <div class="name">Fábio Ivanhosky</div>
+                        <div class="text">Vem ni mim tico-tico.</div>
+                    </div>
+                </article>
+
+                <!-- Comentário 4 -->
+                <article class="comment">
+                    <img class="avatar" src="..\Photos\neymar.png" alt="Avatar usuário A">
+                    <div class="body">
+                        <div class="name">Neymar</div>
+                        <div class="text">Me empresta R$200?</div>
+                    </div>
+                </article>
+
+                <!-- Comentário 5 -->
+                <article class="comment">
+                    <img class="avatar" src="https://via.placeholder.com/96.png?text=E" alt="Avatar usuário E">
+                    <div class="body">
+                        <div class="name">Elisa Rocha</div>
+                        <div class="text">Esse layout funcionou bem no meu celular. Talvez testar variações de cores.</div>
+                    </div>
+                </article>
+
+                <!-- Comentário 6 -->
+                <article class="comment">
+                    <img class="avatar" src="https://via.placeholder.com/96.png?text=F" alt="Avatar usuário F">
+                    <div class="body">
+                        <div class="name">Felipe Nunes</div>
+                        <div class="text">Gostei do espaçamento entre os blocos — deixa a leitura agradável.</div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </div>
+</body>
 </html>
