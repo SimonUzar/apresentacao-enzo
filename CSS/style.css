@@ -25,12 +25,20 @@ body{
 }
 
 .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background-color: #2563eb; /* azul */
+
+      background-color: white;
       padding: 12px 24px;
-      color: #fff;
+      color: #000;          
+      border-bottom: 2px solid black;
     }
 
     .navbar .logo {
@@ -47,15 +55,15 @@ body{
     }
 
     .navbar ul li a {
-      color: white;
+      color: black;
       text-decoration: none;
       font-weight: 500;
       transition: color 0.3s;
     }
 
-.navbar ul li a:hover {
-  color: #dbeafe; /* azul mais claro */
-}
+    .navbar ul li a:hover {
+      color: #dbeafe; /* azul mais claro */
+    }
 
 .intro{
   display:grid;
@@ -172,14 +180,15 @@ line-height:1.6;
   .comments-grid{grid-template-columns:1fr}
 }
 
+/* Responsivo da Navbar */
 @media (max-width: 600px) {
-.navbar {
-  flex-direction: column;
-  align-items: flex-start;
-}
-.navbar ul {
-  flex-direction: column;
-  gap: 10px;
-  margin-top: 10px;
-}
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
 }
