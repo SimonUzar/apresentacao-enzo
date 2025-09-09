@@ -162,6 +162,91 @@ body {
   line-height: 1.4;
 }
 
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 40px;
+      background: #f3f4f6;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .timeline {
+      position: relative;
+      margin: 0 auto;
+      padding: 20px 0;
+      width: 90%;
+      max-width: 600px;
+    }
+
+    /* Linha central */
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 0;
+      transform: translateX(-50%);
+      width: 4px;
+      height: 100%;
+      background: #000;
+    }
+
+    /* Evento */
+    .timeline-item {
+      position: relative;
+      width: 50%;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    /* Alterna lados */
+    .timeline-item.left {
+      left: 0;
+      text-align: right;
+    }
+
+    .timeline-item.right {
+      left: 50%;
+      text-align: left;
+    }
+
+    /* Bolinha */
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      top: 30px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #2563eb;
+      border: 3px solid #000;
+      z-index: 1;
+    }
+
+    .timeline-item.left::before {
+      right: -12px;
+    }
+
+    .timeline-item.right::before {
+      left: -12px;
+    }
+
+    /* Caixa de conteúdo */
+    .timeline-content {
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+      display: inline-block;
+    }
+
+    .timeline-content h3 {
+      margin-top: 0;
+    }
+
 /* Responsividade */
 @media (max-width:900px) {
   .intro{grid-template-columns: 140px 1fr}
